@@ -8,7 +8,6 @@ function Curtains({ progress }) {
         className="curtain curtain-left"
         style={{ transform: leftTransform }}
       />
-
       <div
         className="curtain curtain-right"
         style={{ transform: rightTransform }}
