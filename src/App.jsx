@@ -169,7 +169,7 @@ function App() {
       image: dusyaPhoto9,
       text: {
         en: "Yes, yes, here I am, lounging around like a human!",
-        ua: "Так, так я тут типпу кожанка лежу!",
+        ua: "Так, так я тут типу кожанка лежу!",
       },
     },
     {
