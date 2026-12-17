@@ -254,8 +254,8 @@
     padding: 0 8px;
   }
   .scroll-prompt {
-    bottom: 28px;
-    font-size: 10px;
+    bottom: 7%;
+    font-size: 15px;
     letter-spacing: 2px;
   }
   .show-info {
