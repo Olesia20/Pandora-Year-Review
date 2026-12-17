@@ -115,22 +115,22 @@ function App() {
     {
       image: dusyaPhoto2,
       text: {
-        en: "Well, of course, I was the queen!",
-        ua: "Ну звичайно, я була королева!",
+        en: "Well, I was the queen-all 365 days of the year!",
+        ua: "Отже, я була королевою-усі 365 днів!",
       },
     },
     {
       image: dusyaPhoto3,
       text: {
-        en: "And, of course, I was a ballerina!",
-        ua: "А ще, звичайно, я була балериною!",
+        en: "And, of course, I was a ballerina whenever I felt like it.!",
+        ua: "А ще, звичайно,Я була балериною, коли мала настрій.",
       },
     },
     {
       image: dusyaPhoto4,
       text: {
-        en: "And then, I became the MonaCat!",
-        ua: "А потім я стала МонаКиця!",
+        en: "And sometimes I was the MonaCat!",
+        ua: "А деколи я була  МонаКиця!",
       },
     },
     {
@@ -182,15 +182,15 @@ function App() {
     {
       image: dusyaPhoto11,
       text: {
-        en: "And I worked as an electrician, too!",
-        ua: "А ще я працювала електриком!",
+        en: "And I worked as an electrician, No days off!",
+        ua: "А ще я працювала електриком.Без вихідних!",
       },
     },
     {
       image: dusyaPhoto12,
       text: {
-        en: "And I worked out a lot, too!",
-        ua: "І дуже багато займалась спортом!",
+        en: "And I worked out a lot, too. Hard work every day!",
+        ua: "І дуже багато займалась спортом. Кожень день важка праця!",
       },
     },
     {
@@ -203,15 +203,15 @@ function App() {
     {
       image: dusyaPhoto14,
       text: {
-        en: "And, of course, I sang a lot, too!",
-        ua: "Авжеж я і співала багато!",
+        en: "And, of course, I sang every day. My concerts were free!",
+        ua: "Авжеж я співала щодня. Мої концерти були безкоштовними!!",
       },
     },
     {
       image: dusyaPhoto15,
       text: {
-        en: "And this is what I think about this year!",
-        ua: "А це-те що я думаю про цей рік!",
+        en: "The year was very eventful-lots of work, but also planty of rest",
+        ua: "Рік був дуже насичений, багато праці, але і багато відпочинку",
       },
     },
   ];
